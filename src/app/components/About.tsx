@@ -85,10 +85,10 @@ const About = () => {
                 Kent Joseph Gesoro
               </h2>
               <p className="text-lightgray text-sm uppercase tracking-widest mb-4">
-                Cloud Engineer
+                OPEN TO CLOUD, INFRASTRUCTURE & IT SUPPORT ROLES
               </p>
 
-              {/* Status Indicator */}
+              {/* Status Indicator 
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-green-50 border border-green-200 rounded-full mb-8 w-fit">
                 <span className="relative flex h-3 w-3">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
@@ -97,7 +97,7 @@ const About = () => {
                 <span className="text-sm font-medium text-green-700">
                   Open to Cloud Engineering Internships
                 </span>
-              </div>
+              </div>*/}
 
               {/* Story Cards */}
               <div className="space-y-6">
@@ -109,14 +109,14 @@ const About = () => {
                     <div>
                       <h3 className="font-semibold mb-2">Now</h3>
                       <p className="text-gray-300 leading-relaxed text-sm md:text-base">
-                        Over the last year, I have focused on self-studying
-                        Microsoft Azure, building proficiency in Infrastructure
-                        as Code (Terraform), and building automated CI/CD
-                        pipelines. I thrive in the space between code and
-                        operations—ensuring software is delivered reliably and
-                        securely. I am now actively seeking a Cloud Engineering
-                        internship to apply these skills in a real-world
-                        production environment.
+                        I recently graduated with a BSIT degree from Cebu
+                        Technological University, and since then I've focused on
+                        learning cloud infrastructure, networking, and systems
+                        administration—especially with Microsoft Azure. I'm
+                        looking for an entry-level IT, systems, or cloud support
+                        role where I can apply my troubleshooting mindset and
+                        hands-on lab experience in a real production
+                        environment.
                       </p>
                     </div>
                   </div>
@@ -139,7 +139,7 @@ const About = () => {
                         logic. I found myself more interested in how to host,
                         scale, and secure the application than in writing the
                         code itself. This realization led me to pivot towards
-                        Cloud Engineering and DevOps.
+                        Cloud Engineering.
                       </p>
                     </div>
                   </div>
@@ -157,9 +157,9 @@ const About = () => {
                     <div>
                       <h3 className="font-semibold mb-2">The Beginning</h3>
                       <p className="text-lightgray leading-relaxed text-sm md:text-base">
-                        I am a final-year BSIT student at Cebu Technological
-                        University. My journey began with full-stack
-                        development, building applications with the MERN stack.
+                        I hold a BSIT degree from Cebu Technological University.
+                        My journey began with full-stack development, building
+                        applications with the MERN stack.
                       </p>
                     </div>
                   </div>

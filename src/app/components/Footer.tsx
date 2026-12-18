@@ -18,7 +18,7 @@ const Footer = () => {
             className="text-center md:text-left md:flex-1"
           >
             <p className="text-sm text-lightgray">
-              © 2025 Kent Gesoro. All Rights Reserved.
+              © 2027 Kent Gesoro. All Rights Reserved.
             </p>
           </motion.div>
 
