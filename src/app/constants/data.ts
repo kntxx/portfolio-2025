@@ -206,6 +206,14 @@ interface Certification {
 }
 
 export const certifications: Certification[] = [
+  // {
+  //   name: "Azure Administrator Associate (AZ-104)",
+  //   issuer: "Microsoft Learn / Udemy • Course in Progress",
+  //   code: "Target Exam: July 2026",
+  //   date: "2026",
+  //   link: "#",
+  //   icon: SiMicrosoftazure,
+  // },
   {
     name: "Azure Administrator Associate (AZ-104)",
     issuer: "Microsoft Learn / Udemy • Course in Progress",
@@ -247,14 +255,14 @@ export const certifications: Certification[] = [
     link: "https://coursera.org/verify/ZM694U3CZ8Q3",
     icon: SiMeta,
   },
-  {
-    name: "Foundations of User Experience (UX) Design",
-    issuer: "Google (Coursera)",
-    code: "42QDP8VFNKFA",
-    date: "2022",
-    link: "https://coursera.org/verify/42QDP8VFNKFA",
-    icon: SiGoogle,
-  },
+  // {
+  //   name: "Foundations of User Experience (UX) Design",
+  //   issuer: "Google (Coursera)",
+  //   code: "42QDP8VFNKFA",
+  //   date: "2022",
+  //   link: "https://coursera.org/verify/42QDP8VFNKFA",
+  //   icon: SiGoogle,
+  // },
   {
     name: "Creative Web Design",
     issuer: "TESDA Call Center Academy",
