@@ -215,6 +215,14 @@ export const certifications: Certification[] = [
   //   icon: SiMicrosoftazure,
   // },
   {
+    name: "Azure Administrator Associate (AZ-104)",
+    issuer: "Microsoft Learn / Udemy • Course in Progress",
+    code: "Target Exam: July 2026",
+    date: "2026",
+    link: "#",
+    icon: SiMicrosoftazure,
+  },
+  {
     name: "Introduction to Cloud Infrastructure: Describe cloud concepts",
     issuer: "Microsoft Learn",
     code: "Training Badges",

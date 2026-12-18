@@ -50,18 +50,9 @@ const Nav = () => {
               offset={-100}
               to="home"
             >
-              <div className="relative">
-                <Image
-                  src="/santa-hat.png"
-                  alt="Santa Hat"
-                  width={45}
-                  height={45}
-                  className="absolute -top-4 -left-5 rotate-[-20deg] z-10"
-                />
-                <h1 className="font-neue font-semibold text-[40px] md:text-[1rem]  lg:text-[2.5rem] cursor-pointer">
-                  KG.
-                </h1>
-              </div>
+              <h1 className="font-neue font-semibold text-[40px] md:text-[1rem]  lg:text-[2.5rem] cursor-pointer">
+                KG.
+              </h1>
             </Link>
           </motion.div>
           <div className="hidden md:flex">
@@ -90,7 +81,7 @@ const Nav = () => {
               <li>
                 <a
                   href="#"
-                  // href="/Kent_Gesoro_Intern_Cloud_Engineer_Resume.pdf"
+                  // href="/Kent_Joseph_Gesoro_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-4 py-2 bg-black text-white rounded-full hover:bg-gray-800 transition-colors text-sm font-medium"
